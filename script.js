@@ -317,7 +317,7 @@ function createBarChart(country) {
             datasets: [
 
                 {
-                    label: "Additional Confirmed Cases",
+                    label: "Increase Since Previous Recorded Date",
                     data: newCases,
                     backgroundColor: "orange"
                 }
