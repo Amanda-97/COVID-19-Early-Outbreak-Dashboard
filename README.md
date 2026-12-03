@@ -37,15 +37,9 @@ Formula:
 
 Active Cases = Confirmed Cases - Deaths - Recoveries
 
-**Daily New Cases**
+**Increases in Confirmed Cases Between Recorded Dates**
 
-New cases are calculated by subtracting the previous cumulative confirmed cases from the current cumulative confirmed cases.
-
-Formula:
-
-New Cases = Current Confirmed Cases - Previous Confirmed Cases
-
-The calculation uses consecutive records available in the dataset.
+The bar chart shows the increase in confirmed cases between consecutive recorded dates. This is calculated by subtracting the previous recorded confirmed case total from the current recorded total. Since the dataset contains records for selected dates rather than every day, the values represent increases between recorded dates and not daily new cases.
 
 ## How to Run the Project
 
