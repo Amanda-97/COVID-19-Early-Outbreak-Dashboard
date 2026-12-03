@@ -290,7 +290,7 @@ function createBarChart(country) {
     const newCases = records.map(function(record, index) {
 
         if (index === 0) {
-            return record.confirmed;
+            return 0;
         }
 
         return Math.max(
