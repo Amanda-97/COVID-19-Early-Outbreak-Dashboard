@@ -1,3 +1,4 @@
+
 # COVID-19 Early Outbreak Dashboard
 
 ## Project Overview
@@ -23,13 +24,14 @@ The five countries included are China, Italy, South Korea, the United States and
 - Country selection for five countries.
 - Metric cards displaying confirmed cases, deaths, recoveries and active cases.
 - Line chart showing COVID-19 trends over time.
-- Bar chart displaying changes in new confirmed cases.
+- Bar chart displaying increases in confirmed cases between recorded dates.
 - Automatic updates when a different country is selected.
+- Date range filtering and reset functionality.
 - Responsive dashboard layout.
 
 ## Calculations
 
-**Active Cases**
+### Active Cases
 
 Active cases are calculated by subtracting deaths and recoveries from confirmed cases.
 
@@ -37,9 +39,11 @@ Formula:
 
 Active Cases = Confirmed Cases - Deaths - Recoveries
 
-**Increases in Confirmed Cases Between Recorded Dates**
+### Increases in Confirmed Cases Between Recorded Dates
 
-The bar chart shows the increase in confirmed cases between consecutive recorded dates. This is calculated by subtracting the previous recorded confirmed case total from the current recorded total. Since the dataset contains records for selected dates rather than every day, the values represent increases between recorded dates and not daily new cases.
+The bar chart shows the increase in confirmed cases between consecutive recorded dates. This is calculated by subtracting the previous recorded confirmed case total from the current recorded total.
+
+Since the dataset contains records for selected dates rather than every day, the values represent increases between recorded dates and not daily new cases.
 
 ## How to Run the Project
 
@@ -51,16 +55,19 @@ The bar chart shows the increase in confirmed cases between consecutive recorded
 
 ## Testing
 
-The dashboard was tested using different countries, including China, Italy and South Africa.
+The dashboard was tested using all five countries: China, Italy, South Korea, the United States and South Africa.
 
 The following features were checked:
 
 - Country selector updates the dashboard.
 - Metric cards display the selected country's figures.
 - Line chart updates when a different country is selected.
-- Daily new cases bar chart updates when a different country is selected.
-- Active cases calculations were checked against expected figures.
+- Bar chart updates when a different country is selected.
+- Active cases calculations were checked.
 - South Africa's first confirmed case appears on 5 March 2020.
+- Date range filtering works correctly.
+- Reset button restores the full date range.
+- Responsive layout was checked on desktop, tablet and mobile screens.
 
 ## Data Source
 
